@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Birthday Surprise</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #1a0b1c;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #100512 0%, #29122d 50%, #46194b 100%);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Cover Screen */
+        #cover {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: rgba(16, 5, 18, 0.95);
+            z-index: 10;
+            transition: opacity 0.8s ease;
+        }
+
+        .pulse-btn {
+            padding: 18px 36px;
+            font-size: 1.25rem;
+            background: linear-gradient(45deg, #ff416c, #ff4b2b);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(255, 65, 108, 0.4);
+            animation: pulse 2s infinite;
+            transition: transform 0.3s;
+        }
+
+        .pulse-btn:hover {
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(0.95); }
+        }
+
+        /* Main Content */
+        #content {
+            display: none;
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .photo-frame {
+            width: 150px;
+            height: 150px;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            background: #331536;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .photo-frame img:hover {
+            transform: scale(1.1);
+        }
+
+        .message-box {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            line-height: 1.8;
+            font-size: 1.1rem;
+            text-align: justify;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="cover">
+        <h2>একটি বিশেষ সারপ্রাইজ আছে...</h2>
+        <br>
+        <button class="pulse-btn" onclick="reveal()">খুলুন</button>
+    </div>
+
+    <div class="container" id="content">
+        <h1>শুভ জন্মদিন!</h1>
+
+        <div class="gallery">
+            <!-- Replace these placeholder URLs with your actual image links -->
+            <div class="photo-frame"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=300" alt="Memory 1"></div>
+            <div class="photo-frame"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=300" alt="Memory 2"></div>
+            <div class="photo-frame"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300" alt="Memory 3"></div>
+        </div>
+
+        <div class="message-box">
+            <p>শুভ জন্মদিন আমার প্রিয় মানুষ। আজকের দিনটি শুধু তোমার হাসিতে ভরে উঠুক। আমাদের এই পথচলাটা অদ্ভুত সুন্দর, কারণ আমরা শুরুটা করেছিলাম সেরা বন্ধু হিসেবে। আর আজ তুমি আমার জীবনের অবিচ্ছেদ্য অংশ, আমার ভবিষ্যৎ।</p>
+            <br>
+            <p>মানুষ হিসেবে তোমার ওই কোমল মন আর অমায়িক ব্যবহার আমাকে সবসময় মুগ্ধ করে। তুমি যেভাবে সবার সাথে মিশে যাও, কোনো অহংকার ছাড়াই সবার পাশে দাঁড়াও—তা সত্যিই বিরল। তোমার এই কাইন্ড নেচারটাই পৃথিবীর কঠিন সময়েও আমাকে সবচেয়ে বেশি আশ্বস্ত করে। বন্ধুত্ব থেকে শুরু হওয়া এই ভরসা আজ এক গভীর ভালোবাসায় রূপ নিয়েছে।</p>
+            <br>
+            <p>আমাদের এই পথচলায় কতশত স্মৃতি জমেছে, যা গুনে শেষ করা যাবে না। বন্ধুর কাঁধে মাথা রাখার যে নির্ভরতা ছিল, আজ তা আমার জীবনসঙ্গীর ভালোবাসায় আরও গাঢ় হয়েছে। তুমি শুধু আমার পাশে আছো তা নয়, আমার ভালো থাকার প্রতিটি মুহূর্তের কারণ হয়ে আছো।</p>
+            <br>
+            <p>সামনে আমাদের পুরো একটা জীবন। জানি, পথ সবসময় মসৃণ হবে না, কিন্তু তোমার ওই শান্ত মনের ছোঁয়ায় যেকোনো ঝড়কেই আমরা ভালোবাসা দিয়ে জয় করে নেব। আজকের দিনে আমার একটাই প্রার্থনা, তোমার এই সুন্দর মনটা যেন সারাজীবন এভাবেই ভালো থাকে। আমাদের আগামী দিনগুলো যেন ভালোবাসা আর শ্রদ্ধায় ভরপুর হয়, আর আমরা যেন হাত ধরে বাকিটা জীবন পার করতে পারি। শুভ জন্মদিন!</p>
+        </div>
+    </div>
+
+    <script>
+        function reveal() {
+            const cover = document.getElementById('cover');
+            const content = document.getElementById('content');
+            
+            cover.style.opacity = '0';
+            setTimeout(() => {
+                cover.classList.add('hidden');
+                content.style.display = 'block';
+                setTimeout(() => {
+                    content.style.opacity = '1';
+                }, 50);
+            }, 800);
+        }
+    </script>
+</body>
+</html>
